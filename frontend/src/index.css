@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@300;400&display=swap');
+
+:root {
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Lato', sans-serif;
+  --color-background: #FFFFFF;
+  --color-background-alt: #F8F8F8;
+  --color-text: #222222;
+  --color-accent: #6A0E2A; /* Deep, elegant maroon */
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+p {
+  text-align: center;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .header-nav {
+    display: none;
+  }
+
+  .mobile-nav-icon {
+    display: block;
+  }
+
+  .header-wrapper {
+    padding: 1rem 1.5rem;
+  }
+
+  body {
+    font-size: 14px;
+  }
+
+  /* Improve touch targets for mobile */
+  button, a, input, select, textarea {
+    min-height: 44px;
+  }
+
+  /* Better spacing for mobile */
+  section {
+    padding: 3rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 13px;
+  }
+
+  /* Smaller touch targets for very small screens */
+  button, a, input, select, textarea {
+    min-height: 40px;
+  }
+
+  /* Reduce section padding for mobile */
+  section {
+    padding: 2rem 0;
+  }
+
+  /* Better line height for mobile reading */
+  p {
+    line-height: 1.6;
+  }
+
+  /* Improve text readability */
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 320px) {
+  body {
+    font-size: 12px;
+  }
+
+  /* Very compact spacing for very small screens */
+  section {
+    padding: 1.5rem 0;
+  }
+}

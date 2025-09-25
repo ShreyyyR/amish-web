@@ -1,0 +1,213 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Footer Styles */
+.App-footer {
+  background-color: #1a1a1a; /* Dark background to contrast with light pages */
+  color: #f0f0f0; /* Off-white text for readability */
+  padding: 40px 20px;
+  font-size: 14px;
+  border-top: 1px solid #333333; /* Subtle border */
+  font-family: var(--font-sans); /* Consistent font */
+
+  @media (max-width: 768px) {
+    padding: 30px 15px;
+    font-size: 13px;
+  }
+
+  @media (max-width: 480px) {
+    padding: 25px 10px;
+    font-size: 12px;
+  }
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 180px;
+  margin: 10px;
+}
+
+.footer-section h3 {
+  color: var(--color-accent); /* Use accent color for headings */
+  margin-bottom: 15px;
+  font-size: 16px;
+  font-family: var(--font-serif); /* Use serif font for headings */
+}
+
+.footer-section p {
+  line-height: 1.6;
+  color: #cccccc; /* Slightly darker text for paragraphs */
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: #cccccc; /* Light grey for links */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: var(--color-accent); /* Accent color on hover */
+}
+
+.social-links a {
+  color: #cccccc; /* Light grey for social links */
+  text-decoration: none;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: var(--color-accent); /* Accent color on hover */
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #333333; /* Consistent border */
+  color: #aaaaaa; /* Slightly darker text for copyright */
+}
+/* Radhe shyam */
+/* Blog Page Styles */
+.blog-container {
+  padding: 8rem 5%;
+  text-align: center;
+
+  @media (max-width: 768px) {
+    padding: 6rem 3%;
+  }
+
+  @media (max-width: 480px) {
+    padding: 4rem 2%;
+  }
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 4rem;
+
+  @media (max-width: 768px) {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  @media (max-width: 480px) {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+}
+
+.blog-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+
+  @media (max-width: 480px) {
+    height: 180px;
+  }
+}
+
+.card-content {
+  padding: 1.5rem;
+
+  @media (max-width: 480px) {
+    padding: 1rem;
+  }
+}
+
+.card-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-primary);
+
+  @media (max-width: 768px) {
+    font-size: 1.3rem;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+  }
+}
+
+.card-excerpt {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.6;
+
+  @media (max-width: 480px) {
+    font-size: 0.9rem;
+  }
+}
